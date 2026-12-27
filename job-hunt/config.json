@@ -1,0 +1,25 @@
+{
+  "gaji_minimum": 5000000,
+  "maks_syarat_pengalaman_tahun": 2,
+  "maks_umur_lowongan_hari": 60,
+  "abaikan_perusahaan": [
+    "nama perusahaan yang dilewati"
+  ],
+  "kata_kunci": [
+    "system analyst",
+    "it analyst",
+    "analis sistem"
+  ],
+  "halaman_glints": [
+    "loker-system-analyst-bandung",
+    "loker-system-analyst-jakarta",
+    "loker-system-analyst-remote"
+  ],
+  "wilayah_bandung": [
+    "bandung",
+    "cimahi"
+  ],
+  "wilayah_jakarta": [
+    "jakarta"
+  ]
+}

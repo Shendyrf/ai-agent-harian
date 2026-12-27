@@ -1,0 +1,124 @@
+{
+  "jenis": "activity",
+  "judul": "AD-02 Agent Pengingat Monev",
+  "lajur": [
+    "AI Agent",
+    "Pengguna"
+  ],
+  "langkah": [
+    {
+      "id": "1",
+      "lajur": "AI Agent",
+      "tipe": "mulai_waktu",
+      "teks": "Senin-Jumat<br>16.45"
+    },
+    {
+      "id": "2",
+      "lajur": "AI Agent",
+      "teks": "Cari file yang dikerjakan hari ini"
+    },
+    {
+      "id": "3",
+      "lajur": "AI Agent",
+      "teks": "Susun usulan isi dan pertanyaan"
+    },
+    {
+      "id": "4",
+      "lajur": "AI Agent",
+      "teks": "Kirim notifikasi pengingat"
+    },
+    {
+      "id": "5",
+      "lajur": "Pengguna",
+      "teks": "Balas kegiatan, pembelajaran, dan kendala"
+    },
+    {
+      "id": "6",
+      "lajur": "AI Agent",
+      "tipe": "keputusan",
+      "teks": "Jawaban sudah lengkap?"
+    },
+    {
+      "id": "7",
+      "lajur": "AI Agent",
+      "teks": "Susun tiga kolom dalam satu blok"
+    },
+    {
+      "id": "8",
+      "lajur": "Pengguna",
+      "teks": "Salin blok, buka formulir monev"
+    },
+    {
+      "id": "9",
+      "lajur": "Pengguna",
+      "teks": "Klik tombol isi otomatis, lalu periksa isinya"
+    },
+    {
+      "id": "10",
+      "lajur": "Pengguna",
+      "teks": "Isi kehadiran dan centang pernyataan"
+    },
+    {
+      "id": "11",
+      "lajur": "Pengguna",
+      "teks": "Klik Simpan dan Kirim"
+    },
+    {
+      "id": "12",
+      "lajur": "Pengguna",
+      "tipe": "selesai"
+    }
+  ],
+  "alur": [
+    [
+      "1",
+      "2"
+    ],
+    [
+      "2",
+      "3"
+    ],
+    [
+      "3",
+      "4"
+    ],
+    [
+      "4",
+      "5"
+    ],
+    [
+      "5",
+      "6"
+    ],
+    [
+      "7",
+      "8"
+    ],
+    [
+      "8",
+      "9"
+    ],
+    [
+      "9",
+      "10"
+    ],
+    [
+      "10",
+      "11"
+    ],
+    [
+      "11",
+      "12"
+    ],
+    [
+      "6",
+      "5",
+      "Belum"
+    ],
+    [
+      "6",
+      "7",
+      "Ya"
+    ]
+  ]
+}

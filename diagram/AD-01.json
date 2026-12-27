@@ -1,0 +1,28 @@
+{
+  "jenis": "activity",
+  "judul": "AD-01 Agent Job Hunt",
+  "lajur": ["Pengguna", "Agent Cloud", "Google Sheet"],
+  "langkah": [
+    {"id": "1", "lajur": "Agent Cloud", "tipe": "mulai_waktu", "teks": "Senin-Jumat<br>12.15 dan 16.15"},
+    {"id": "2", "lajur": "Agent Cloud", "teks": "Baca lowongan yang sudah tercatat"},
+    {"id": "3", "lajur": "Agent Cloud", "teks": "Cari lowongan di 4 situs"},
+    {"id": "4", "lajur": "Agent Cloud", "teks": "Saring posisi, lokasi, gaji, pengalaman, dan duplikat"},
+    {"id": "5", "lajur": "Agent Cloud", "tipe": "keputusan", "teks": "Ada lowongan baru?"},
+    {"id": "6", "lajur": "Pengguna", "teks": "Terima notifikasi: tidak ada lowongan baru"},
+    {"id": "7", "lajur": "Pengguna", "tipe": "selesai"},
+    {"id": "8", "lajur": "Agent Cloud", "teks": "Cocokkan lowongan dengan CV"},
+    {"id": "9", "lajur": "Agent Cloud", "teks": "Beri Saran AI dan Job Value"},
+    {"id": "10", "lajur": "Google Sheet", "teks": "Tambah lowongan baru, baris lama tidak diubah"},
+    {"id": "11", "lajur": "Agent Cloud", "teks": "Kirim notifikasi lowongan baru"},
+    {"id": "12", "lajur": "Pengguna", "teks": "Buka Sheet dan baca sarannya"},
+    {"id": "13", "lajur": "Pengguna", "tipe": "keputusan", "teks": "Mau dilamar?"},
+    {"id": "14", "lajur": "Pengguna", "teks": "Lamar sendiri lewat link"},
+    {"id": "15", "lajur": "Pengguna", "teks": "Ubah Status dan isi Catatan di Sheet"},
+    {"id": "16", "lajur": "Pengguna", "tipe": "selesai"}
+  ],
+  "alur": [
+    ["1", "2"], ["2", "3"], ["3", "4"], ["4", "5"],
+    ["5", "6", "Tidak"], ["6", "7"], ["5", "8", "Ya"], ["8", "9"], ["9", "10"], ["10", "11"],
+    ["11", "12"], ["12", "13"], ["13", "14", "Ya"], ["13", "15", "Tidak"], ["14", "15"], ["15", "16"]
+  ]
+}

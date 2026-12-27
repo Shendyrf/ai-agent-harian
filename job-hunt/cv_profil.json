@@ -1,0 +1,46 @@
+{
+  "_petunjuk": "CONTOH. Ganti sesuai CV Anda. Pola di sebelah kanan dicari di deskripsi lowongan. Jika sudah menguasai sesuatu di 'belum', pindahkan ke 'punya'. 'inti' = tanda bahwa pekerjaannya memang system analyst.",
+  "min_cocok_persen": 60,
+  "min_inti": 2,
+  "inti": [
+    "Analisis kebutuhan",
+    "Proses bisnis",
+    "Dokumen spesifikasi",
+    "Pemodelan (BPMN/UML/flowchart)",
+    "ERD & data modeling",
+    "UAT & pengujian",
+    "Dokumentasi sistem"
+  ],
+  "punya": {
+    "Analisis kebutuhan": "requirements?\\s*(gathering|analysis|management)|(gather|elicit|analy[sz]e|document|identify|understand)\\w*[^.]{0,40}(requirement|business needs)|(user|business|client'?s?)\\s+(requirement|need)|kebutuhan (bisnis|sistem|user|pengguna|fungsional)",
+    "Proses bisnis": "business process|proses bisnis|process flow|as-is",
+    "Dokumen spesifikasi": "\\b(srs|frs|fsd|brd|tsd|sdd|prd)\\b|(functional|technical|system)\\s*(and|/|&)?\\s*(technical|functional)?\\s*spec|spesifikasi (fungsional|teknis|sistem)|design document",
+    "Pemodelan (BPMN/UML/flowchart)": "\\b(bpmn|uml)\\b|(activity|flow|sequence|system) diagram|use case|flowchart|system flow",
+    "ERD & data modeling": "\\berds?\\b|entity relationship|data model|database design",
+    "UAT & pengujian": "\\buat\\b|acceptance test|test (case|scenario|plan)|skenario (uji|pengujian)|(system|integration|software) testing|pengujian sistem",
+    "Dokumentasi sistem": "(technical|system|project)?\\s*documentation|dokumentasi (teknis|sistem|dalam)",
+    "SQL & database": "\\b(ms)?sql\\b|mysql|postgres|databases?\\b",
+    "REST API": "\\bapi\\b|web services",
+    "Agile & SDLC": "\\bagile\\b|\\bscrum\\b|\\bsdlc\\b|user stor"
+  },
+  "belum": {
+    "ERP/SAP": [
+      "\\berp\\b|\\bsap\\b|\\bodoo\\b|business central",
+      2
+    ],
+    "Cloud/DevOps": [
+      "\\baws\\b|\\bazure\\b|\\bgcp\\b|docker|kubernetes|ci/cd|devops",
+      2
+    ],
+    ".NET/Java": [
+      "\\.net\\b|c#|\\bjava\\b",
+      1
+    ]
+  },
+  "gugur": {
+    "wajib sertifikasi ERP": "certified in erp|(wajib|memiliki) sertifi[^.]{0,30}(erp|sap)"
+  },
+  "perhatian": {
+    "bisa ditempatkan di klien/luar kota": "placed at the client|outside jakarta|penempatan (di )?(klien|client)|traveling|travelling"
+  }
+}

@@ -1,0 +1,9 @@
+# Data pribadi dan hasil jalan tidak ikut diunggah
+*.xlsx
+*.log
+.env
+deskripsi.json
+calon.json
+penilaian.json
+permintaan.md
+__pycache__/
