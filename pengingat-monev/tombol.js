@@ -1,5 +1,5 @@
 // Bookmarklet: mengisi tiga kolom laporan dari clipboard. Tidak pernah mengirim laporan.
-// Ganti alamat portal di bawah, lalu jadikan satu baris dengan awalan javascript: (lihat README).
+// Ganti alamat portal di bawah, lalu jalankan buat_bookmark.py.
 (async () => {
   const KOLOM = ["Uraian aktivitas", "Pembelajaran yang diperoleh", "Kendala yang dialami"];
   const url = new URL(location.href);
@@ -11,11 +11,11 @@
   let teks = "";
   try { teks = await navigator.clipboard.readText(); } catch (e) { teks = ""; }
   if (!/MONEV\s+\d{4}-\d{2}-\d{2}/.test(teks)) {
-    teks = prompt("Tempel blok MONEV dari Claude di sini, lalu klik OK:") || "";
+    teks = prompt("Tempel blok MONEV dari AI di sini, lalu klik OK:") || "";
   }
   const cocok = teks.match(/MONEV\s+(\d{4}-\d{2}-\d{2})\s*\[Uraian aktivitas\]([\s\S]*?)\[Pembelajaran yang diperoleh\]([\s\S]*?)\[Kendala yang dialami\]([\s\S]*)/);
   if (!cocok) {
-    alert("Blok MONEV tidak ditemukan. Salin satu blok utuh dari Claude, lalu coba lagi.");
+    alert("Blok MONEV tidak ditemukan. Salin satu blok utuh dari AI, lalu coba lagi.");
     return "blok-salah";
   }
   if (cocok[1] !== tanggal) {
@@ -45,7 +45,7 @@
     return "kolom-tidak-ada";
   }
   const terisi = KOLOM.filter((k, i) => kotak[i].value.trim() && kotak[i].value.trim() !== isi[i]);
-  if (terisi.length && !confirm("Sudah ada teks di: " + terisi.join(", ") + ". Ganti dengan draf dari Claude?")) {
+  if (terisi.length && !confirm("Sudah ada teks di: " + terisi.join(", ") + ". Ganti dengan draf dari AI?")) {
     return "batal";
   }
   const pasang = Object.getOwnPropertyDescriptor(HTMLTextAreaElement.prototype, "value").set;
